@@ -1,3 +1,7 @@
+!!! CE CODE FUT REALISE PAR DADO KOITA
+!!! Il s'agit du code module des fonctions et routines nécéessaires à la résolution numérique de la diffusion de flux de chaleurs en 2D
+!!! Avec les 
+
 MODULE conduction
 
     IMPLICIT NONE
@@ -304,3 +308,4 @@ MODULE conduction
     END SUBROUTINE
 
 END MODULE conduction
+
