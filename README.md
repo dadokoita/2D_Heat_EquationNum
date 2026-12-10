@@ -344,4 +344,6 @@ L'erreur ||erreur||_2 diminue quand N_série augmente (jusqu'à la limite de pr�
 
 ## 📝 Licence
 
-MIT
+Ce projet est distribué sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
+
+Copyright (c) 2026 dadokoita
