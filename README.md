@@ -1,6 +1,6 @@
 # 2D_Heat_EquationNum
 
-# TP2 - Résolution de l'équation de Laplace 2D par Différences Finies
+# Résolution de l'équation de Laplace 2D par Différences Finies
 
 Résolution numérique du problème de conduction de la chaleur 2D (équation de Laplace) par la méthode des différences finies et la méthode itérative S.O.R. (Successive Over-Relaxation) par points.
 
